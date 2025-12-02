@@ -1,0 +1,92 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #D4A017;
+  margin: 0;
+  padding: 0;
+}
+
+
+#mynavbar {
+  background: #000;
+  padding: 15px 0;
+  text-align: center;
+  border-bottom: 1px solid #D4A017;
+  box-shadow: 0 0 10px rgba(212, 160, 23, 0.2);
+}
+
+#mynavbar .nav-link {
+  color: #D4A017;
+  margin: 0 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+#mynavbar .nav-link:hover {
+  color: #FFD700;
+  text-shadow: 0 0 10px #FFD700, 0 0 20px #D4A017;
+}
+
+@keyframes shine {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+h1, h2 {
+  background: linear-gradient(90deg, #D4A017, #FFD700, #D4A017);
+  background-size: 200% auto;
+  -webkit-background-clip: text;: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 3s linear infinite;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+home {
+  min-height: 100vh;
+  padding-top: 120px;
+  text-align: center;
+  color: #D4A017;
+}
+
+
+.project-card, .card-body{
+  border: 1px solid #D4A017;
+  background-color: #111;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(212, 160, 23, 0.6);
+}
+
+
+#contact a {
+  color: #D4A017;
+  text-decoration: none;
+  transition: color 0.3s, text-shadow 0.3s;
+  background-color: black;
+}
+
+#contact a:hover {
+  color: #FFD700;
+  text-shadow: 0 0 10px #FFD700;
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid #D4A017;
+  color: #D4A017;
+  background-color: #000;
+  font-size: 14px;
+}
+
